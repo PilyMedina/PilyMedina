@@ -49,8 +49,6 @@ I enjoy building applications, learning new technologies and improving my progra
 
 # 📌 Current Interests
 
-🌱 Improving my skills in **Web Development**
-⚡ Learning more about **modern frontend frameworks**
 🧠 Practicing **problem solving and software design**
 
 ---
