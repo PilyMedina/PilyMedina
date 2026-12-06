@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Pilar Medina
 
-### 💻 Software Development Student | ITLA
+### 💻 Software Development  | ITLA
 
 ### 🚀 Passionate about Clean and Efficient Code
 
@@ -8,7 +8,7 @@
 
 ## 👩‍💻 About Me
 
-💻 Term student of **Technology in Software Development at ITLA**
+
 🚀 I enjoy solving problems in a **clean, efficient and elegant way**
 📚 Currently learning **modern web development and backend technologies**
 
